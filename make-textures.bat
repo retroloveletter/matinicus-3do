@@ -1,0 +1,1 @@
+python tools/textures/make-texccbs.py

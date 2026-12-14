@@ -1,0 +1,34 @@
+{
+    "takeme": "C:\\Development\\3DO\\Projects\\matrework\\takeme",
+    "src": "C:\\Development\\3DO\\Projects\\matrework\\src",
+    "texture_assets": "C:\\Development\\3DO\\Projects\\matrework\\assets\\textures",    
+    "texture_animation":
+    [
+        {
+            "entry": "T013",
+            "frames": ["T014"]
+        }
+    ],
+    "texture_trans_pixc": "0xE800E80",
+    "texture_trans": [],
+    "passable_middles": [],
+    "teleport_pits":
+    [
+        {
+            "map_num": 8,
+            "player_x": 18350080,
+            "player_z": -4063232,
+            "player_angle": 4194304
+        },
+        {
+            "map_num": 0,
+            "player_x": 2490368,
+            "player_z": -4849664,
+            "player_angle": 4194304
+        }
+    ],
+    "texture_tints": 
+    {
+        "T015": "green"
+    }
+}
