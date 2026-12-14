@@ -11,6 +11,10 @@ texccbs.cel and spriteccbs.cel
 
 All textures and sprites must have dimensions that are powers of two.
 
+All textures are 4bpp.
+
+Sprite bpp varies and are converted appropriately via sprite cel build script.
+
 
 # Dev Environment Setup
 
@@ -45,21 +49,33 @@ If you create mods for Terminus, I ask that you not present them as products pub
 
 # How to Modify Maps
 Download and install Ultimate Doom Builder (UDB).
+
 Add original DOOM.WAD as a WAD resource when opening Matinicus WAD files. 
 I cannot distribute DOOM.WAD, you will have to obtain on your own.
+
 All maps start out as WAD files and are later converted.
+
 The Matinicus engine does not read WAD files.
+
 Due to various 3DO constraints, WAD files are carefully curated. 
+
 Open and review /assets/wads/Map0.wad and Map1.wad
+
 Run make-maps.bat from a terminal to re-convert UDB maps to engine map format.
-This script relies on having python installed, see 'Set up 3DO dev environment'.
+
+This script relies on having python installed, see 'Dev Environment Setup'.
 
 ## General UDB config:
 Add DOOM.WAD as WAD resource.
+
 Game configuration: Doom - Doom Format.
+
 Ensure nodes are built upon saving WAD.
+
 Custom textures are added using Slade3.
+
 Texture names must be 4 characters wide at this time. Follow existing conventions.
+
 DOOM entities are converted to custom engine entities.
 
 # How to Modify Sprites
