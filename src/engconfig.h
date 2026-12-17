@@ -16,8 +16,8 @@
 // new game starting map, player position, and facing angle.
 // override this to spawn anywhere when starting a new game.
 #define START_MAP_NUM 0                     // first map to load
-#define START_WX_F16 UDB_TO_3DO(0)          // ensure this is 1/16th scale of UDB units
-#define START_WZ_F16 UDB_TO_3DO(0)          // ensure this is 1/16th scale of UDB units
+#define START_WX_F16 UDB_TO_3DO(0)          // enter UDB units, this converts it to 1/16th scale for you (engine scale)
+#define START_WZ_F16 UDB_TO_3DO(0)          // enter UDB units, this converts it to 1/16th scale for you (engine scale)
 #define START_WA_F16 ML_ANG_64_F16          // ensure this is 0-255 rather than 0-359
 #define MAX_MAPS 2                          // how many maps in game? set up in maps.c
 
@@ -119,7 +119,7 @@
 #define MAX_SAVEFILES 4
 #define ABS_MAX_SAVEFILE_LEN 25
 #define MAX_SAVEFILE_USER_LEN 7
-#define GAMESAVE_PREFIX "TERM."              // use 4 uppercase letters and a period (font only supports uppercase)
+#define GAMESAVE_PREFIX "MATI."              // use 4 uppercase letters and a period (font only supports uppercase)
 
 // input
 #define MAX_MOUSE_SENS_OPTIONS 9
